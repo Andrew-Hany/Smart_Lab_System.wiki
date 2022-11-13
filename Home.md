@@ -49,12 +49,12 @@ Done By:
 # Architecture
 ## Flow Chart for module 1
 
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  />
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  width="600"/>
 
 ## Flow Chart for module 2
 
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   />
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
 
 ## Block diagram for the whole system
 
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   />
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
