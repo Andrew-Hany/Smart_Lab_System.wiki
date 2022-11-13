@@ -1,4 +1,4 @@
-# Embedded Systems - Project2: Car Parking System
+# Embedded Systems 
 
 Done By:
 Andrew Zaki
