@@ -1,4 +1,4 @@
-# Embedded Systems 
+# Embedded Systems - Smart Lab System
 
 Done By:
 Andrew Zaki
