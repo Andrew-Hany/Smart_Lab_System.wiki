@@ -14,11 +14,9 @@ Done By:
 * ArduinoBlue Application
 ## Hardware Components
 1. STM32 Nucleo-32: STM32L432KC
-
-1. Bluetooth Module: HC-06
+1. USB-to-TTL Module
 1. PIR motion detection sensor
 1. SSD1306 0.96 inch I2C OLED
-1. USB-to-TTL Module
 1. Relay
 1. LEDs
 
