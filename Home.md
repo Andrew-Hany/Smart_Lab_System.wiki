@@ -14,11 +14,29 @@ Done By:
 * ArduinoBlue Application
 ## Hardware Components
 1. STM32 Nucleo-32: STM32L432KC
-1. USB-to-TTL Module
-1. PIR motion detection sensor
-1. SSD1306 0.96 inch I2C OLED
-1. Relay
-1. LEDs
+<ol>
+
+<p><img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="300"  /></p>
+<li>
+  <p>USB-to-TTL Module </p>
+  <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic2.jpg" width="300"  />
+</li>
+<li>
+   <p> PIR motion detection sensor</p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic3.jpg" width="300"  />
+</li>
+<li>
+    <p>SSD1306 0.96 inch I2C OLED </p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic4.jpg" width="300"  />
+</li>
+<li>
+  <p> Relay </p>
+  <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic5.jpg" width="300"  />
+</li>
+<li>
+    <p>LEDs </p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg" width="300"  />
+</li>
 
 
 # Architecture
