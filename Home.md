@@ -46,6 +46,10 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
     <p>LEDs </p>
    <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg" width="300"  />
 </li>
+<li>
+    <p> Light Sensor</p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.jpg" width="300"  />
+</li>
 </ol>
 
 # Architecture
