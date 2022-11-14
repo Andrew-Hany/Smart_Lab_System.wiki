@@ -8,6 +8,8 @@ Done By:
 
 # Project Idea
 
+We plan to introduce a smart lab monitoring system, "Smart Lab System". Our system copmrises of two main modules. Firstly, the security module which is responsiple mainly to allow/disallow the user from the entering the lab. The user enter his password and if he exceeds the maximum limit an alarm is issued. However, if the user is able to enter the lab successfully the second module is called. Secondly, lightining control module, which is responsiple to control the light in the lab. When the user enters the room, the system checks if the intensity of the current lightining is sufficent or not, in other words if we have sunlight illuminating the lab. If it is not, then the system opens the lights and keep it on for a certain period of time or as long as there is motion detected in the lab. However, if the timeout passes and there is no motion in the lab then the ligh control module closes off the lights. In a nutshell, our project aims on saving the lights in labs by checking if there is need to turn on the lights. Also, our system serves as an authentication to allow/disallow the user from entering the lab.
+
 # Objective
 
 # Components
