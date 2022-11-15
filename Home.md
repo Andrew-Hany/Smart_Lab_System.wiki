@@ -86,7 +86,8 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  width="600"/>
 
-Description of the flow chart for module 1:
+## Description of the flow chart for module 1:
+
 1.	The system starts in a waiting state
 2.	Then, it initializes a counter of password trials to 0
 3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module
