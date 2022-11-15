@@ -91,7 +91,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 1.	The system starts in a waiting state.
 2.	Then, it intializes a counter of password trials to 0.
 3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module.
-4.	The password is sent to MCU via Bluetooth.
+4.	The password is sent to MCU via Bluetooth from the user's mobile phone.
 5.	We check if the password is correct to open the door, and return to waiting state.
 6.	 If password is incorrect:
  
