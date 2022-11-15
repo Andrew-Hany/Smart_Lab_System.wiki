@@ -65,11 +65,11 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 <li>
    <span>  USB-to-TTL Module </span>
   (<a href="https://components101.com/modules/pl2303-usb-to-ttl-serial-converter-module">Helping resources1</a>)
-  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources2</a>)
+  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Helping_resources/bluetooth_module.pdf">Helping resources2</a>)
 </li>
 <li>
   <span>  PIR motion detection sensor </span>
-  (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">datasheet</a>)
+  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/DataSheets/MotionSensor.pdf">datasheet</a>)
   (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">Helping resources</a>) 
 </li>
 <li>
@@ -82,13 +82,12 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </li>
 <li>
     <span> Light Sensor</span>
-  (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">datasheet</a>)
-  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources</a>)
+  (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">Helping resources</a>)
 </li>
 <li>
   <span>HC-06 wirless bluetooth module :</span> 
-  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
-
+  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources1</a>)
+ (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Helping_resources/bluetooth_module.pdf">Helping resources2</a>)
 </li>
 </ol>
 
