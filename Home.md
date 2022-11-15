@@ -125,7 +125,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ***
 
-Note, All references are linked in hyperlinks.sdfgfgfghjghjjjjjjjjjjjjjjjjjjjjjjj
+Note, All references are linked in hyperlinks.
 
 ## Flow Chart for module 2
 
