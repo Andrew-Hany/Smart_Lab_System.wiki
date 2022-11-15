@@ -109,12 +109,12 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ## Description of the flow chart for module 2:
 
-1.	Start the system by checking motion using PIR motion detection sensor
-2.	If no motion detected, turn leds OFF if they were ON. 
+1.	Start the system by checking motion using PIR motion detection sensor.
+2.	If no motion detected, turn LEDs OFF if they were ON. 
 3.	If motion detected, check light intensity in the room.
-4.	If light intensity is High, keep leds OFF.
+4.	If light intensity is High, keep LEDs OFF.
 5.	If light intensity is low, turn lights ON.
-6.	Intialize timer for 30 minutes, to keep leds ON.
+6.	Initialize timer for 30 minutes, to keep LEDs ON.
 7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
 
