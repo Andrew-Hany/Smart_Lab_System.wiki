@@ -53,7 +53,7 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
    <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.png" width="300"  />
 </li>
 <li>
-    <p> Light Sensor</p>
+    <p> Buzzer</p>
    <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="300"  />
 </li>
 </ol>
