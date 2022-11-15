@@ -22,7 +22,6 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 
 ## Hardware Components
 
-
 <ol>
 <li>
   <p>STM32 Nucleo-32: STM32L432KC </p>
@@ -58,6 +57,48 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 </li>
 </ol>
 
+## Data Sheets & Helping resources
+
+<ol>
+<li>
+   <span>  USB-to-TTL Module </span>
+  (<a href="https://components101.com/modules/pl2303-usb-to-ttl-serial-converter-module">Helping resources1</a>)
+  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources2</a>)
+</li>
+<li>
+
+  <span>  PIR motion detection sensor </span>
+  (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">datasheet</a>)
+  (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">Helping resources</a>)
+ 
+</li>
+<li>
+
+  <span> SSD1306 0.96 inch I2C OLED </span>
+  (<a href="https://components101.com/displays/oled-display-ssd1306">Helping resources</a>)
+
+</li>
+<li>
+
+   <span> Relay </span>
+ 
+  (<a href="https://microcontrollerslab.com/5v-single-channel-relay-module-pinout-working-interfacing-applications-datasheet/">Helping resources</a>)
+</li>
+
+<li>
+    <span> Light Sensor</span>
+  (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">datasheet</a>)
+  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources</a>)
+</li>
+
+<li>
+  <span>HC-06 wirless bluetooth module :</span> 
+(<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
+
+</li>
+
+</ol>
+
 # Architecture
 ## Flow Chart for module 1
 
@@ -70,3 +111,5 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 ## Block diagram for the whole system
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
+
+***
