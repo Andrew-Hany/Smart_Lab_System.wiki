@@ -94,22 +94,33 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 4.	The password is sent to MCU via Bluetooth
 5.	We check if the password is correct
 * Open the door
-
 * Return to waiting state
 
 6.    If password is incorrect
-
-*      ⦁ Display Error Message
-
-*      ⦁ Increment counter of password trials
-*   
-*      ⦁ Check if password trial count is greater than 3
-*         
-*        - Turn Buzzer On
-*     
-*      ⦁ Check if password trial count is less than 3
-*     
-*        - Return to Entering password stage
+<ul>
+<li>
+Display Error Message
+</li>
+<li>
+Increment counter of password trials
+</li>
+<li>
+Check if password trial count is greater than 3
+</li>
+<ul>
+<li>
+   Turn Buzzer On
+</li>
+</ul>
+<li>
+ Check if password trial count is less than 3
+</li>
+<ul>
+<li>
+ Return to Entering password stage
+</li>
+</ul>
+</ul>
 
 ## Flow Chart for module 2
 
