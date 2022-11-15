@@ -6,9 +6,16 @@ Done By:
 * Seif Ashraf
 * Seif Aser
 
+# Motivation
+Saving energy reduces air and water pollution and conserves natural resources, which in turn creates a healthier living environment for people everywhere. Turning the lights off when you leave your room is necessary to help save electricity and lower your utility bills. Turning your lights off can help save energy and money. It can also help reduce carbon emission and other harmful greenhouse gases. Hence, turning off your lights is a simple way to help protect the environment and save the planet [Link1](https://www.google.com/search?q=why+to+save+eneregey&rlz=1C1GCEA_enEG997EG997&oq=why+to+save+eneregey+&aqs=chrome..69i57j0i22i30l9.159219j0j7&sourceid=chrome&ie=UTF-8), [Link2](https://www.astralenergyllc.com/5-essential-facts-about-turning-off-your-lights-to-save-energy/).
+
+We noticed in our department, Computer Science and Computer Engineering department @The American University in Cairo that we do not have energy saving methods. All labs are 24/7 powered on unless someone turn them off. Another flaw we noticed was the security at the labs. Our labs are secure however, we thought if we can connect the authentication method available at our labs so that we can use this to save energy. 
+
 # Project Idea
 
-We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum limit. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
+We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum limit. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. 
+
+When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
 In a nutshell, our project aims to save the lights in labs by checking if there is a need to turn on the lights. Also, our system serves as authentication to allow/disallow the user from entering the lab.
 
 # Main Features
