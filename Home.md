@@ -66,20 +66,15 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
   (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources2</a>)
 </li>
 <li>
-
   <span>  PIR motion detection sensor </span>
   (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">datasheet</a>)
-  (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">Helping resources</a>)
- 
+  (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">Helping resources</a>) 
 </li>
 <li>
-
   <span> SSD1306 0.96 inch I2C OLED </span>
   (<a href="https://components101.com/displays/oled-display-ssd1306">Helping resources</a>)
-
 </li>
 <li>
-
    <span> Relay </span>
    (<a href="https://microcontrollerslab.com/5v-single-channel-relay-module-pinout-working-interfacing-applications-datasheet/">Helping resources</a>)
 </li>
