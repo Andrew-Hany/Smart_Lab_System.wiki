@@ -18,51 +18,24 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ## Software Components
 
-* Keil uVision 5
-* STM32CubeMX
-* ArduinoBlue Application
+| Software Name  | Details |
+| ------------- | ------------- |
+| Keil uVision 5  | The µVision IDE combines project management, run-time environment, build facilities, source code editing, and program debugging in a single powerful environment [Link.](https://www2.keil.com/mdk5/uvision/) |
+| STM32CubeMX   | A graphical tool that allows a very easy configuration of STM32 microcontrollers and microprocessors [Link.](https://www.st.com/en/development-tools/stm32cubemx.html)  |
+| ArduinoBlue | ArduinoBlue is an easy to use iOS/Android application that allows Arduino control over bluetooth [Link.](https://sites.google.com/stonybrook.edu/arduinoble/)  |
 
 ## Hardware Components
-
-<ol>
-<li>
-  <p>STM32 Nucleo-32: STM32L432KC </p>
-  <p><img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="300"  /></p>
-</li>
-<li>
-  <p>USB-to-TTL Module </p>
-  <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic2.jpg" width="300"  />
-</li>
-<li>
-   <p> PIR motion detection sensor</p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic3.jpg" width="300"  />
-</li>
-<li>
-    <p>SSD1306 0.96 inch I2C OLED </p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic4.jpg" width="300"  />
-</li>
-<li>
-  <p> Relay </p>
-  <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic5.jpg" width="300"  />
-</li>
-<li>
-    <p>LEDs </p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg" width="300"  />
-</li>
-<li>
-    <p> Light Sensor</p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.png" width="300"  />
-</li>
-<li>
-    <p> Buzzer</p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="300"  />
-</li>
-<li>
-    <p> HC-06 wirless bluetooth module</p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic9.png" width="300"  />
-</li
-</ol>
-
+| Software Name  | Details | Image |
+| ------------- | ------------- |  ------------- |
+| STM32 Nucleo-32: STM32L432KC | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="75"  /> |
+| USB-to-TTL Module  | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic2.jpg" width="75"  /> |
+| PIR motion detection sensor | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic3.jpg" width="75"  /> |
+| SSD1306 0.96 inch I2C OLED  | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic4.jpg" width="75"  /> |
+| Relay | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic5.jpg" width="75"  /> |
+| LEDs  | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg" width="75"  /> |
+| Light Sensor  | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.png" width="300"  />|
+| Buzzer| The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="75"  /> |
+| HC-06 wirless bluetooth module | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. [Link](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic9.png" width="75"  /> |
 ## Data Sheets & Helping resources
 
 <ol>
