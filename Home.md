@@ -11,6 +11,12 @@ Done By:
 We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum limit. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
 In a nutshell, our project aims to save the lights in labs by checking if there is a need to turn on the lights. Also, our system serves as authentication to allow/disallow the user from entering the lab.
 
+#Main Features
+
+* Authenticate the user to allow or disallow him from entering the lab.
+* Check current lightening intensity, whether the place is illuminated with sunlight or not.
+* Turn on the light if it is dark and there is movement detected.
+* Turn off the light when there is no movement detected. 
 
 # Objective
 
