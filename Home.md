@@ -22,10 +22,12 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 
 ## Hardware Components
 
-1. STM32 Nucleo-32: STM32L432KC
-<ol>
 
-<p><img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="300"  /></p>
+<ol>
+<li>
+  <p>STM32 Nucleo-32: STM32L432KC </p>
+  <p><img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="300"  /></p>
+</li>
 <li>
   <p>USB-to-TTL Module </p>
   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic2.jpg" width="300"  />
@@ -48,7 +50,11 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 </li>
 <li>
     <p> Light Sensor</p>
-   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.jpg" width="300"  />
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic7.png" width="300"  />
+</li>
+<li>
+    <p> Light Sensor</p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="300"  />
 </li>
 </ol>
 
