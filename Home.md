@@ -82,11 +82,11 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </li>
 <li>
     <span> Light Sensor</span>
-  (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">Helping resources</a>)
+  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
 </li>
 <li>
   <span>HC-06 wirless bluetooth module :</span> 
-  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources1</a>)
+ (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">Helping resources1</a>)
  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Helping_resources/bluetooth_module.pdf">Helping resources2</a>)
 </li>
 </ol>
