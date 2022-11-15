@@ -81,22 +81,18 @@ We plan to introduce a smart lab monitoring system, "Smart Lab System". Our syst
 <li>
 
    <span> Relay </span>
- 
-  (<a href="https://microcontrollerslab.com/5v-single-channel-relay-module-pinout-working-interfacing-applications-datasheet/">Helping resources</a>)
+   (<a href="https://microcontrollerslab.com/5v-single-channel-relay-module-pinout-working-interfacing-applications-datasheet/">Helping resources</a>)
 </li>
-
 <li>
     <span> Light Sensor</span>
   (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">datasheet</a>)
   (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg">Helping resources</a>)
 </li>
-
 <li>
   <span>HC-06 wirless bluetooth module :</span> 
-(<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
+  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
 
 </li>
-
 </ol>
 
 # Architecture
