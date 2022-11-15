@@ -93,24 +93,23 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module
 4.	The password is sent to MCU via Bluetooth
 5.	We check if the password is correct
+* Open the door
 
-     ⦁ Open the door
-
-     ⦁ Return to waiting state
+* Return to waiting state
 
 6.    If password is incorrect
 
-     ⦁ Display Error Message
+*      ⦁ Display Error Message
 
-     ⦁ Increment counter of password trials
-  
-     ⦁ Check if password trial count is greater than 3
-        
-       - Turn Buzzer On
-    
-     ⦁ Check if password trial count is less than 3
-    
-       - Return to Entering password stage
+*      ⦁ Increment counter of password trials
+*   
+*      ⦁ Check if password trial count is greater than 3
+*         
+*        - Turn Buzzer On
+*     
+*      ⦁ Check if password trial count is less than 3
+*     
+*        - Return to Entering password stage
 
 ## Flow Chart for module 2
 
