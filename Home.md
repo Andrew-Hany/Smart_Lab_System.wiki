@@ -131,6 +131,9 @@ Note, All references are linked in hyperlinks.sdfgfgfghjghjjjjjjjjjjjjjjjjjjjjjj
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
 
+## Description of the flow chart for module 2:
+
+
 ## Block diagram for the whole system
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
