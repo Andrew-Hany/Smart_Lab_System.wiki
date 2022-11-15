@@ -57,6 +57,10 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
     <p> Buzzer</p>
    <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="300"  />
 </li>
+<li>
+    <p> HC-06 wirless bluetooth module</p>
+   <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic9.png" width="300"  />
+</li
 </ol>
 
 ## Data Sheets & Helping resources
