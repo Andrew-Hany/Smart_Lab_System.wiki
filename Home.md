@@ -108,4 +108,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
 
+# Slides
+<a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14">proposal Slides</a>
+
 ***
