@@ -88,39 +88,20 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ## Description of the flow chart for module 1:
 
-1.	The system starts in a waiting state
-2.	Then, it initializes a counter of password trials to 0
-3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module
-4.	The password is sent to MCU via Bluetooth
-5.	We check if the password is correct
-* Open the door
-* Return to waiting state
+1.	The system starts in a waiting state.
+2.	Then, it intializes a counter of password trials to 0.
+3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module.
+4.	The password is sent to MCU via Bluetooth.
+5.	We check if the password is correct to open the door, and return to waiting state.
+6.	 If password is incorrect:
+ 
+	    ⦁      =>  Display Error Message.
 
-6.    If password is incorrect
-<ul>
-<li>
-Display Error Message
-</li>
-<li>
-Increment counter of password trials
-</li>
-<li>
-Check if password trial count is greater than 3
-</li>
-<ul>
-<li>
-   Turn Buzzer On
-</li>
-</ul>
-<li>
- Check if password trial count is less than 3
-</li>
-<ul>
-<li>
- Return to Entering password stage
-</li>
-</ul>
-</ul>
+	    ⦁      =>  Increment counter of password trials.
+
+	    ⦁      =>  Check if password trial count is greater than 3, turn the buzzer on.
+
+	    ⦁      =>  Check if password trial count is less than 3, return to the stage of entering password.
 
 ## Flow Chart for module 2
 
