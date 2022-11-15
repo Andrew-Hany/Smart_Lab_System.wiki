@@ -25,7 +25,6 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 * Turn on the light if it is dark and there is movement detected.
 * Turn off the light when there is no movement detected. 
 
-# Objective
 
 # Components
 
