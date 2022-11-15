@@ -105,7 +105,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ## Flow Chart for module 2
 
-![image](https://user-images.githubusercontent.com/92097748/201997127-0fd3a5f7-c71d-4200-95c9-cfcd82f8ae59.png)
+![image](https://user-images.githubusercontent.com/92097748/201998062-26580e45-4301-436c-92bc-e0c6fd82a13d.png)
 
 ## Description of the flow chart for module 2:
 
