@@ -38,7 +38,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 | ArduinoBlue | ArduinoBlue is an easy to use iOS/Android application that allows Arduino control over bluetooth [Link.](https://sites.google.com/stonybrook.edu/arduinoble/)  |
 
 ## Hardware Components
-| Software Name  | Details | Image |
+| Component Name  | Details | Image |
 | ------------- | ------------- |  ------------- |
 | STM32 Nucleo-32: STM32L432KC | The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller [Link.](https://www.st.com/en/evaluation-tools/nucleo-l432kc.html) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic1.jpg" width="200"  /> |
 | USB-to-TTL Module  | It's a small USB to TTL serial tool, using the PL2303 chip. You can use it to connect some serial device to your PC via USB port [Link.](https://store.fut-electronics.com/products/usb-to-ttl-module-pl2303) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic2.jpg" width="200"  /> |
