@@ -105,7 +105,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 ## Flow Chart for module 2
 
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
+![image](https://user-images.githubusercontent.com/92097748/201997127-0fd3a5f7-c71d-4200-95c9-cfcd82f8ae59.png)
 
 ## Description of the flow chart for module 2:
 
