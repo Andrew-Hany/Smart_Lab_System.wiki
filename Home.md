@@ -126,22 +126,15 @@ Check if password trial count is greater than 3
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
 
-## Block diagram for the whole system
-
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
-
-# Slides
-<a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
-
-***
-
-Note, All references are linked in hyperlinks.
-
-## Flow Chart for module 2
-
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
-
 ## Description of the flow chart for module 2:
+
+1.	Start the system by checking motion using PIR motion detection sensor
+2.	If no motion detected, turn leds OFF if they were ON. 
+3.	If motion detected, check light intensity in the room.
+4.	If light intensity is High, keep leds OFF.
+5.	If light intensity is low, turn lights ON.
+6.	Intialize timer for 30 minutes, to keep leds ON.
+7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
 
 ## Block diagram for the whole system
