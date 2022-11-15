@@ -82,7 +82,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </ol>
 
 # Architecture
-## Flow Chart for module 1
+## Flow Chart for module 1 (Lab Security)
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  width="600"/>
 
@@ -103,7 +103,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 	    ⦁      =>  Check if password trial count is less than 3, return to the stage of entering password.
 
-## Flow Chart for module 2
+## Flow Chart for module 2 (Lightening control system)
 
 ![image](https://user-images.githubusercontent.com/92097748/201998062-26580e45-4301-436c-92bc-e0c6fd82a13d.png)
 
