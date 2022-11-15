@@ -2,7 +2,7 @@
 
 Done By:
 * Andrew Zaki
-* Seif Aser
+* Seif Rady
 * Youssef Hussien
 * Seif Ashraf
 
@@ -14,14 +14,14 @@ We noticed in our department, Computer Science and Computer Engineering departme
 
 # Project Idea
 
-We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum limit. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. 
+We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum number of wrong password entries. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. 
 
 When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
 In a nutshell, our project aims to save the lights in labs by checking if there is a need to turn on the lights. Also, our system serves as authentication to allow/disallow the user from entering the lab.
 
 # Main Features
 
-* Authenticate the user to allow or disallow him from entering the lab.
+* Authenticate the user to allow or disallow him from entering the lab through a password.
 * Check current lightening intensity, whether the place is illuminated with sunlight or not.
 * Turn on the light if it is dark and there is movement detected.
 * Turn off the light when there is no movement detected. 
@@ -85,6 +85,46 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 ## Flow Chart for module 1
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  width="600"/>
+
+Description of the flow chart for module 1:
+1.	The system starts in a waiting state
+2.	Then, it initializes a counter of password trials to 0
+3.	A user enters a password on ArduinoBlue after connecting to HC-06 Bluetooth module
+4.	The password is sent to MCU via Bluetooth
+5.	We check if the password is correct
+
+     ⦁ Open the door
+
+     ⦁ Return to waiting state
+
+6.    If password is incorrect
+
+     ⦁ Display Error Message
+
+     ⦁ Increment counter of password trials
+  
+     ⦁ Check if password trial count is greater than 3
+        
+       - Turn Buzzer On
+    
+     ⦁ Check if password trial count is less than 3
+    
+       - Return to Entering password stage
+
+## Flow Chart for module 2
+
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart2.jpeg"   width="600"/>
+
+## Block diagram for the whole system
+
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
+
+# Slides
+<a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
+
+***
+
+Note, All references are linked in hyperlinks.sdfgfgfghjghjjjjjjjjjjjjjjjjjjjjjjj
 
 ## Flow Chart for module 2
 
