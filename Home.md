@@ -120,6 +120,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
+<br></br>
 <a  href="https://docs.google.com/presentation/d/1cUk5VqtMSJAH1yEN_lDx_qgr3SoCK0dqWozv5HfQhyI/edit?usp=sharing"> First Milestone Slides</a>
 
 ***
