@@ -14,17 +14,19 @@ We noticed in our department, Computer Science and Computer Engineering departme
 
 # Project Idea
 
-We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password, and an alarm is issued if he exceeds the maximum number of wrong password entries. However, if the user can enter the lab successfully, the second module is the second lighting control module, which is responsible for controlling the light in the lab. 
+We plan to introduce an intelligent lab monitoring system, "Smart Lab System." Our system comprises two main modules. Firstly, the security module is responsible mainly for allowing/disallowing the user from entering the lab. The user enters his password through a keypad, and an alarm is issued if he exceeds the maximum number of wrong password entries. However, if the user enters the password successfully then he can enter the lab successfully and an electric relay strike opening the door for the user. The second module is the lighting control module, which is responsible for controlling the light in the lab, this module checks the current lightening in the lab. If there is no sufficent lightening and there is current movement in the lab then it turns on the light. However, if we do not have movement in the lab, i.e. there are no people in the lab or there is sufficient lighting then there is no need to turn on the lights and thus we turn them off saving energy.  
 
 When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
 In a nutshell, our project aims to save the lights in labs by checking if there is a need to turn on the lights. Also, our system serves as authentication to allow/disallow the user from entering the lab.
 
 # Main Features
 
-* Authenticate the user to allow or disallow him from entering the lab through a password.
+* Authenticate the user to allow or disallow him from entering the lab through a password entered through a keypad.
+* Issue an alarm if the password is entered wrong three times an alarm is issued.
+* Open the door if the user is able to enter the correct password. 
 * Check current lightening intensity, whether the place is illuminated with sunlight or not.
 * Turn on the light if it is dark and there is movement detected.
-* Turn off the light when there is no movement detected. 
+* Turn off the light when there is no movement detected or there is sunlight detected. 
 
 
 # Components
