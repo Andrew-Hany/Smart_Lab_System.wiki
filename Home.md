@@ -80,6 +80,7 @@ We have two block diagrams, one for the security module and one for the lighteni
 ## Block diagram of the Security Module
 
 <img src="https://user-images.githubusercontent.com/51879475/204671505-c05ad231-2262-4e6d-8580-659a14cf9155.png"   width="1000"/>
+
 ## Block diagram of the Lightening Module
 
 <img src="https://user-images.githubusercontent.com/51879475/204672103-56191552-497c-425a-ba28-1137e4292d93.png"   width="1000"/>
@@ -121,6 +122,20 @@ We have two block diagrams, one for the security module and one for the lighteni
 7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
 
+# First Milestone Outcomes
+
+In the first milestone we were able to construct the security module except for the LCD part that we will continue working on in the next sprint. Also, we were able to complete the lightening module in its entirety. In the next sprint we will continue working on the missing deliverables and will try to make the system work using interrupts instead of polling. We will also make the relay work on a real door instead of only sending an electric strike without real output to test it on which we are doing in this sprint only for demo purposes.
+
+Below are two images showing the two modules of the system (Security and Lightening) that we finished in this sprint.
+<br></br>
+
+Lightening Module
+<br></br>
+![image](https://user-images.githubusercontent.com/51879475/204672781-25ef3611-4dab-4a4a-bd1d-dba416c54ce4.png)
+
+Security Module
+<br></br>
+![image](https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png)
 
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
