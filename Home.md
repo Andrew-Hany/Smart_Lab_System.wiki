@@ -1,4 +1,4 @@
-# Embedded Systems - Smart Lab System
+# Embedded Systems - Smart Lab System (SLS)
 
 Done By:
 * Andrew Zaki
@@ -80,6 +80,9 @@ We have two block diagrams, one for the security module and one for the lighteni
 ## Block diagram of the Security Module
 
 <img src="https://user-images.githubusercontent.com/51879475/204671505-c05ad231-2262-4e6d-8580-659a14cf9155.png"   width="1000"/>
+## Block diagram of the Lightening Module
+
+<img src="https://user-images.githubusercontent.com/51879475/204672103-56191552-497c-425a-ba28-1137e4292d93.png"   width="1000"/>
 
 ## Flow Chart for module 1 (Lab Security)
 
