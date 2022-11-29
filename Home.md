@@ -75,6 +75,11 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </ol>
 
 # Architecture
+
+## Block diagram for the whole system
+
+<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
+
 ## Flow Chart for module 1 (Lab Security)
 
 <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/flowchart1.jpeg"  width="600"/>
@@ -112,12 +117,10 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
 
-## Block diagram for the whole system
-
-<img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/blockdiagram.jpeg"   width="1000"/>
 
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
+<a  href="https://docs.google.com/presentation/d/1cUk5VqtMSJAH1yEN_lDx_qgr3SoCK0dqWozv5HfQhyI/edit?usp=sharing"> First Milestone Slides</a>
 
 ***
 
