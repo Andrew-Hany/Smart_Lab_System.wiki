@@ -62,7 +62,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </li>
 <li>
   <span> LCD Module Display I2C 1602 QAPASS  </span>
-  (<a href="https://components101.com/displays/oled-display-ssd1306">Helping resources</a>)
+  (<a href="https://datasheet4u.com/datasheet-pdf/CA/LCD-1602A/pdf.php?id=519148">Helping resources</a>)
 </li>
 <li>
    <span> Relay </span>
@@ -70,7 +70,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 </li>
 <li>
     <span> Photoresistor Sensor Module</span>
-  (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
+  (<a href="https://www.sunfounder.com/products/photoresistor-sensor-module">Helping resources</a>)
 </li>
 </ol>
 
