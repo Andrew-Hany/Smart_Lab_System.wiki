@@ -50,22 +50,18 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 | LEDs  | A light-emitting diode (LED) is a semiconductor device that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons [Link.](https://en.wikipedia.org/wiki/Light-emitting_diode) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic6.jpg" width="200"  /> |
 | Photoresistor Sensor Module | Also known as light dependent resistors (LDR), are light sensitive devices most often used to indicate the presence or absence of light, or to measure the light intensity.[Link.](https://eepower.com/resistor-guide/resistor-types/photo-resistor/#) | <img src="https://user-images.githubusercontent.com/51879475/204666873-ccf70735-d90a-4e26-8dbc-bf2ad36cf6d7.png" width="200"  />|
 | Buzzer| A buzzer or beeper is an audio signaling device, which may be mechanical, electromechanical, or piezoelectric.[Link](https://en.wikipedia.org/wiki/Buzzer) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic8.png" width="200"  /> |
-| HC-06 wirless bluetooth module | HM-06 is a Bluetooth module designed for establishing short range wireless data communication between two microcontrollers or systems. The module works on Bluetooth 2.0 communication protocol and it can only act as a slave device [Link.](https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet) | <img src="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Images/pic9.png" width="200"  /> |
+
 ## Data Sheets & Helping resources
 
 <ol>
-<li>
-   <span>  USB-to-TTL Module </span>
-  (<a href="https://components101.com/modules/pl2303-usb-to-ttl-serial-converter-module">Helping resources1</a>)
-  (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Helping_resources/bluetooth_module.pdf">Helping resources2</a>)
-</li>
+
 <li>
   <span>  PIR motion detection sensor </span>
   (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/DataSheets/MotionSensor.pdf">datasheet</a>)
   (<a href="https://components101.com/sensors/hc-sr501-pir-sensor">Helping resources</a>) 
 </li>
 <li>
-  <span> SSD1306 0.96 inch I2C OLED </span>
+  <span> LCD Module Display I2C 1602 QAPASS  </span>
   (<a href="https://components101.com/displays/oled-display-ssd1306">Helping resources</a>)
 </li>
 <li>
@@ -73,13 +69,8 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
    (<a href="https://microcontrollerslab.com/5v-single-channel-relay-module-pinout-working-interfacing-applications-datasheet/">Helping resources</a>)
 </li>
 <li>
-    <span> Light Sensor</span>
+    <span> Photoresistor Sensor Module</span>
   (<a href="https://components101.com/sensors/bh1750-ambient-light-sensor">Helping resources</a>)
-</li>
-<li>
-  <span>HC-06 wirless bluetooth module :</span> 
- (<a href="https://components101.com/wireless/hc-06-bluetooth-module-pinout-datasheet">Helping resources1</a>)
- (<a href="https://github.com/Andrew-Hany/Smart_Lab_Lystem/blob/main/Helping_resources/bluetooth_module.pdf">Helping resources2</a>)
 </li>
 </ol>
 
