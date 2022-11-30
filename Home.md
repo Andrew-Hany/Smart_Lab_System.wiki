@@ -122,10 +122,9 @@ We have two block diagrams, one for the security module and one for the lighteni
 7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
 # First Milestone Demo
+video showing the system working delivering the progress outlined above in this sprint
 
-https://user-images.githubusercontent.com/51879475/204673420-0ac8b923-656e-4843-8ece-327fcbf01fb5.mp4
-
-
+https://user-images.githubusercontent.com/51879475/204674376-027cf190-68f5-4e51-8509-72f2f077b258.mp4
 
 # First Milestone Outcomes
 
