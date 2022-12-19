@@ -180,7 +180,7 @@ Some potential features that could be included in our system might include:
 
 # Conclusion
 
-In conclusion, the "Smart Lab System" is an intelligent monitoring system that is designed to improve security and energy efficiency in laboratories. The system consists of two main modules: a security module and a lighting control module. The security module is responsible for verifying the user's password and allowing or denying access to the lab, while the lighting control module is responsible for turning the lights on or off based on the level of ambient light in the lab and the presence of motion. The goal of the system is to conserve energy by only turning on the lights when necessary and to ensure the security of the lab by verifying the identity of the users.
+In conclusion, the "Smart Lab System" is an intelligent monitoring system that is designed to improve security and turn off lights when not needed in laboratories. The system consists of two main modules: a security module and a lighting control module. The security module is responsible for verifying the user's password and allowing or denying access to the lab, while the lighting control module is responsible for turning the lights on or off based on the level of ambient light in the lab and the presence of motion. The goal of the system is to minimize electricity waste in the labs by only turning on the lights when necessary and to ensure the security of the lab by allowing validated users.
 
 
 # Slides
