@@ -6,6 +6,8 @@ Done By:
 * Youssef Hussien
 * Seif Ashraf
 
+[![module2](https://user-images.githubusercontent.com/92097748/202000630-cf9503b3-b2c8-496b-8fcc-0b83117e3724.jpg)
+](https://www.youtube.com/watch?v=IlqarnoZU6k)
 
 # Motivation
 Saving energy reduces air and water pollution and conserves natural resources, which in turn creates a healthier living environment for people everywhere. Turning the lights off when you leave your room is necessary to help save electricity and lower your utility bills. Turning your lights off can help save energy and money. It can also help reduce carbon emission and other harmful greenhouse gases. Hence, turning off your lights is a simple way to help protect the environment and save the planet [Link1](https://www.google.com/search?q=why+to+save+eneregey&rlz=1C1GCEA_enEG997EG997&oq=why+to+save+eneregey+&aqs=chrome..69i57j0i22i30l9.159219j0j7&sourceid=chrome&ie=UTF-8), [Link2](https://www.astralenergyllc.com/5-essential-facts-about-turning-off-your-lights-to-save-energy/).
@@ -110,7 +112,7 @@ We have two block diagrams, one for the security module and one for the lighteni
 
 ![module2](https://user-images.githubusercontent.com/92097748/202000630-cf9503b3-b2c8-496b-8fcc-0b83117e3724.jpg)
 
-
+['Youtube'](
 ## Description of the flow chart for module 2:
 
 1.	Start the system by checking motion using PIR motion detection sensor.
@@ -124,7 +126,7 @@ We have two block diagrams, one for the security module and one for the lighteni
 # First Milestone Demo
 video showing the system working delivering the progress outlined above in this sprint
 
-https://user-images.githubusercontent.com/51879475/204674376-027cf190-68f5-4e51-8509-72f2f077b258.mp4
+https://user-images.githubusercontent.com/5187947['Youtube'](5/204674376-027cf190-68f5-4e51-8509-72f2f077b258.mp4
 
 # First Milestone Outcomes
 
