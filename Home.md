@@ -153,11 +153,11 @@ Security Module Connections
 ## Lightening Control System Demo (Light Setup)
 [![Lightening Module Light Setup](https://user-images.githubusercontent.com/51879475/208482782-ad396d0b-b8a3-4830-aea3-e17dc5e2a6ff.png)](https://youtu.be/63N0Faf06Qw)
 
-## Lightening control system Demo
+## Lightening Control System Demo (Dark room)
 
 [![Lightening Module](https://user-images.githubusercontent.com/51879475/208477622-967550ef-3c1a-43bc-8c5b-450f158bfec6.png)](https://youtu.be/1XSapxhTxU0)
 
-## Security module connections
+## Security module Demo
 [![Lightening Module](https://user-images.githubusercontent.com/51879475/208482515-44286241-3ed0-4575-b41e-985ddcb90f90.png)](https://youtu.be/Yk4lhI8Cy_Y)
 
 
@@ -165,11 +165,14 @@ Security Module Connections
 ## Security module code walk-through
 ## Lightning control module code walk-through
 
+#Limitations 
+#Future Work
+#Conclusions
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
 <br></br>
 <a  href="https://docs.google.com/presentation/d/1cUk5VqtMSJAH1yEN_lDx_qgr3SoCK0dqWozv5HfQhyI/edit?usp=sharing"> First Milestone Slides</a>
 
 ***
-
+#References
 Note, All references are linked in hyperlinks.
