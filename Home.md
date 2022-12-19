@@ -141,6 +141,16 @@ Security Module
 <br></br>
 ![image](https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png)
 
+# Final Prototype
+## Final Security module connections
+## Final lightening control system connections
+## Final Security module Demo
+## Final lightening control system Demo
+
+# Code tutorial
+## Security module code walk-through
+## Lightning control module code walk-through
+
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
 <br></br>
