@@ -8,7 +8,7 @@ Done By:
 
 
 
-# Motivation
+# Background & Motivation
 Saving energy reduces air and water pollution and conserves natural resources, which in turn creates a healthier living environment for people everywhere. Turning the lights off when you leave your room is necessary to help save electricity and lower your utility bills. Turning your lights off can help save energy and money. It can also help reduce carbon emission and other harmful greenhouse gases. Hence, turning off your lights is a simple way to help protect the environment and save the planet [Link1](https://www.google.com/search?q=why+to+save+eneregey&rlz=1C1GCEA_enEG997EG997&oq=why+to+save+eneregey+&aqs=chrome..69i57j0i22i30l9.159219j0j7&sourceid=chrome&ie=UTF-8), [Link2](https://www.astralenergyllc.com/5-essential-facts-about-turning-off-your-lights-to-save-energy/).
 
 We noticed in our department, Computer Science and Computer Engineering department @The American University in Cairo that we do not have energy saving methods. All labs are 24/7 powered on unless someone turns them off. Another flaw we noticed was the security at the labs. Our labs are secure however, we thought if we can connect the authentication method available at our labs so that we can use this to save energy. 
@@ -20,7 +20,7 @@ We plan to introduce an intelligent lab monitoring system, "Smart Lab System." O
 When the user enters the room, the system checks if the intensity of the current lightning is sufficient or not, in other words, if we have sunlight illuminating the lab. If it is not, the system opens the lights and keeps them on for a certain period or as long as motion is detected in the lab. However, if the timeout passes and there is no motion in the lab, the light control module closes off the lights. 
 In a nutshell, our project aims to save the lights in labs by checking if there is a need to turn on the lights. Also, our system serves as authentication to allow/disallow the user from entering the lab.
 
-# Main Features
+# Requirements and Main Features
 
 * Authenticate the user to allow or disallow him from entering the lab through a password entered through a keypad.
 * Issue an alarm if the password is entered wrong three times an alarm is issued.
@@ -165,14 +165,28 @@ Security Module Connections
 ## Security module code walk-through
 ## Lightning control module code walk-through
 
-#Limitations 
-#Future Work
-#Conclusions
+# Limitations 
+# Future Work
+Some potential features that could be included in our system might include:
+<ul>
+<li> Remote access: The system could be accessed and controlled remotely using a smartphone app or web interface, allowing users to monitor and control the system from anywhere with an internet connection.
+
+<li> Motion detection: The PIR sensor could be used to detect movement and trigger additional alerts or other actions (such as activating cameras or turning on lights).
+
+<li> Security access control: The system could include a a finger print or other type of access control device such as RFID that allows users to enter a the lab through their fingerprints or using their IDs.
+
+<li> LCD display: The LCD display could be used to display information about the system (such as the current time, security status, or light level).
+</ul>
+# Conclusions
+
+In conclusion, the "Smart Lab System" is an intelligent monitoring system that is designed to improve security and energy efficiency in laboratories. The system consists of two main modules: a security module and a lighting control module. The security module is responsible for verifying the user's password and allowing or denying access to the lab, while the lighting control module is responsible for turning the lights on or off based on the level of ambient light in the lab and the presence of motion. The goal of the system is to conserve energy by only turning on the lights when necessary and to ensure the security of the lab by verifying the identity of the users.
+
+
 # Slides
 <a  href="https://docs.google.com/presentation/d/1rVD_XjUft_Yuvk1VKmTtUG_57Ld8dP1usq8P8Bi_Oiw/edit#slide=id.g18da42d0d16_0_14"> Proposal Slides</a>
 <br></br>
 <a  href="https://docs.google.com/presentation/d/1cUk5VqtMSJAH1yEN_lDx_qgr3SoCK0dqWozv5HfQhyI/edit?usp=sharing"> First Milestone Slides</a>
 
 ***
-#References
+# References
 Note, All references are linked in hyperlinks.
