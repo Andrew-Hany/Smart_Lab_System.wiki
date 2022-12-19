@@ -6,8 +6,7 @@ Done By:
 * Youssef Hussien
 * Seif Ashraf
 
-[![module2](https://user-images.githubusercontent.com/92097748/202000630-cf9503b3-b2c8-496b-8fcc-0b83117e3724.jpg)
-](https://www.youtube.com/watch?v=IlqarnoZU6k)
+
 
 # Motivation
 Saving energy reduces air and water pollution and conserves natural resources, which in turn creates a healthier living environment for people everywhere. Turning the lights off when you leave your room is necessary to help save electricity and lower your utility bills. Turning your lights off can help save energy and money. It can also help reduce carbon emission and other harmful greenhouse gases. Hence, turning off your lights is a simple way to help protect the environment and save the planet [Link1](https://www.google.com/search?q=why+to+save+eneregey&rlz=1C1GCEA_enEG997EG997&oq=why+to+save+eneregey+&aqs=chrome..69i57j0i22i30l9.159219j0j7&sourceid=chrome&ie=UTF-8), [Link2](https://www.astralenergyllc.com/5-essential-facts-about-turning-off-your-lights-to-save-energy/).
@@ -110,9 +109,8 @@ We have two block diagrams, one for the security module and one for the lighteni
 
 ## Flow Chart for module 2 (Lightening control system)
 
-![module2](https://user-images.githubusercontent.com/92097748/202000630-cf9503b3-b2c8-496b-8fcc-0b83117e3724.jpg)
+<img src="https://user-images.githubusercontent.com/92097748/202000630-cf9503b3-b2c8-496b-8fcc-0b83117e3724.jpg"  width="600"/>
 
-['Youtube'](
 ## Description of the flow chart for module 2:
 
 1.	Start the system by checking motion using PIR motion detection sensor.
@@ -123,11 +121,6 @@ We have two block diagrams, one for the security module and one for the lighteni
 6.	Initialize timer for 30 minutes, to keep LEDs ON.
 7.	After 30 minutes, start the system again by checking motion then the previously mentioned steps. 
 
-# First Milestone Demo
-video showing the system working delivering the progress outlined above in this sprint
-
-https://user-images.githubusercontent.com/5187947['Youtube'](5/204674376-027cf190-68f5-4e51-8509-72f2f077b258.mp4
-
 # First Milestone Outcomes
 
 In the first milestone we were able to construct the security module except for the LCD part that we will continue working on in the next sprint. Also, we were able to complete the lightening module in its entirety. In the next sprint we will continue working on the missing deliverables and will try to make the system work using interrupts instead of polling. We will also make the relay work on a real door instead of only sending an electric strike without real output to test it on which we are doing in this sprint only for demo purposes.
@@ -135,27 +128,38 @@ In the first milestone we were able to construct the security module except for 
 Below are two images showing the two modules of the system (Security and Lightening) that we finished in this sprint.
 <br></br>
 
-Lightening Module
+Lightening Module Connections
 <br></br>
-![image](https://user-images.githubusercontent.com/51879475/204672781-25ef3611-4dab-4a4a-bd1d-dba416c54ce4.png)
 
-Security Module
+<img src="https://user-images.githubusercontent.com/51879475/204672781-25ef3611-4dab-4a4a-bd1d-dba416c54ce4.png"  width="600"/>
+
+Security Module Connections 
 <br></br>
-![image](https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png)
+<img src="https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png"  width="600"/>
 
-# Final Prototype
+
+
+# Final Project Connections
 ## Final Security module connections
-![image0](https://user-images.githubusercontent.com/51879475/208463721-6b589f31-5d8e-4296-8830-fe0c09a2a560.jpeg)
-![image1](https://user-images.githubusercontent.com/51879475/208463833-77ca8b72-346d-4782-9a9a-7fb49918bc44.jpeg)
+<img src="https://user-images.githubusercontent.com/51879475/208463721-6b589f31-5d8e-4296-8830-fe0c09a2a560.jpeg"  width="600"/>
 
 ## Final lightening control system connections
-
-## Final Security module Demo
-
-https://user-images.githubusercontent.com/51879475/208464613-21ba505d-af87-4240-9d4a-225635e231c7.mov
+<img src="https://user-images.githubusercontent.com/51879475/208480040-35afd95b-4cbe-42d5-ae95-2ed499e18a5f.png"  width="600"/>
 
 
-## Final lightening control system Demo
+
+# Project Demos
+
+## Lightening Control System Demo (Light Setup)
+[![Lightening Module Light Setup](https://user-images.githubusercontent.com/51879475/208482782-ad396d0b-b8a3-4830-aea3-e17dc5e2a6ff.png)](https://youtu.be/63N0Faf06Qw)
+
+## Lightening control system Demo
+
+[![Lightening Module](https://user-images.githubusercontent.com/51879475/208477622-967550ef-3c1a-43bc-8c5b-450f158bfec6.png)](https://youtu.be/1XSapxhTxU0)
+
+## Security module connections
+[![Lightening Module](https://user-images.githubusercontent.com/51879475/208482515-44286241-3ed0-4575-b41e-985ddcb90f90.png)](https://youtu.be/Yk4lhI8Cy_Y)
+
 
 # Code tutorial
 ## Security module code walk-through
