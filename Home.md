@@ -80,7 +80,7 @@ In a nutshell, our project aims to save the lights in labs by checking if there 
 We have two block diagrams, one for the security module and one for the lightening module incorporating both the whole system.
 ## Block diagram of the Security Module
 
-<img src="https://user-images.githubusercontent.com/51879475/204671505-c05ad231-2262-4e6d-8580-659a14cf9155.png"   width="1000"/>
+<img src="(https://user-images.githubusercontent.com/51879475/208502941-58257412-ef33-4c96-818b-e8237688bce1.png"   width="1000"/>
 
 ## Block diagram of the Lightening Module
 
