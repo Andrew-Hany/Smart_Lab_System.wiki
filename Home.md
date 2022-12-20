@@ -126,19 +126,17 @@ We have two block diagrams, one for the security module and one for the lighteni
 In the first milestone we were able to construct the security module except for the LCD part that we will continue working on in the next sprint. Also, we were able to complete the lightening module in its entirety. In the next sprint we aimed to continue working on the missing deliverables and try to make the system work using interrupts instead of polling. We also aimed to make the relay work on a real door instead of only sending an electric strike without real output to test it on which we are doing in this sprint only for demo purposes.
 
 Below are two images showing the two modules of the system (Security and Lightening) that we finished in this sprint.
-<br></br>
 
-##Lightening Module Connections
-<br></br>
+## Lightening Module Connections
 
 <img src="https://user-images.githubusercontent.com/51879475/204672781-25ef3611-4dab-4a4a-bd1d-dba416c54ce4.png"  width="600"/>
 
-##Security Module Connections 
+## Security Module Connections 
 <br></br>
 <img src="https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png"  width="600"/>
 
 # Final Project Outcomes
-In Final milestone we were able to construct the security module with the LCD part that asks the user for Student ID and password. Also, we were able to complete the lightening module in its entirety and tested it in different environments (Dark room / Light room). 
+In Final milestone we were able to construct the security module with the LCD and keypad parts that asks the user for Student ID and Password. We updated the security logic by assigning a different password to each ID instead of one password for all entries. Also, we were able to complete the lightening module in its entirety and tested it in different environments (Dark room / Light room). 
 
 # Final Project Connections
 ## Final Security module connections
