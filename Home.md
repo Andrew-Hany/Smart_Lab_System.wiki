@@ -123,20 +123,21 @@ We have two block diagrams, one for the security module and one for the lighteni
 
 # First Milestone Outcomes
 
-In the first milestone we were able to construct the security module except for the LCD part that we will continue working on in the next sprint. Also, we were able to complete the lightening module in its entirety. In the next sprint we aimed to continue working on the missing deliverables and try to make the system work using interrupts instead of polling. We also aimed to make the relay work on a real door instead of only sending an electric strike without real output to test it on which we are doing in this sprint only for demo purposes.
+In the first milestone we were able to construct the security module except for the LCD part that we will continue working on in the next sprint. Also, we were able to complete the lightening module in its entirety. In the next sprint we will continue working on the missing deliverables and will try to make the system work using interrupts instead of polling. We will also make the relay work on a real door instead of only sending an electric strike without real output to test it on which we are doing in this sprint only for demo purposes.
 
 Below are two images showing the two modules of the system (Security and Lightening) that we finished in this sprint.
+<br></br>
 
-## Lightening Module Connections
+Lightening Module Connections
+<br></br>
 
 <img src="https://user-images.githubusercontent.com/51879475/204672781-25ef3611-4dab-4a4a-bd1d-dba416c54ce4.png"  width="600"/>
 
-## Security Module Connections 
+Security Module Connections 
 <br></br>
 <img src="https://user-images.githubusercontent.com/51879475/204673026-42bee2c4-0557-4bbd-b5f4-47db9139fc84.png"  width="600"/>
 
-# Final Project Outcomes
-In Final milestone we were able to construct the security module with the LCD and keypad parts that asks the user for Student ID and Password. We updated the security logic by assigning a different password to each ID instead of one password for all entries. Also, we were able to complete the lightening module in its entirety and tested it in different environments (Dark room / Light room). 
+
 
 # Final Project Connections
 ## Final Security module connections
@@ -162,9 +163,68 @@ In Final milestone we were able to construct the security module with the LCD an
 
 # Code tutorial
 ## Security module code walk-through
-## Lightning control module code walk-through
+### KeyPad
+Here is how to connect it to your MCU
+![image](https://user-images.githubusercontent.com/61450720/208615509-4c42445b-54f4-4c1a-bd59-b74e66243d49.png)
 
-# Limitations 
+in order to be able to detect which key to be pressed, you need to make 4 GPIO,s output to drive the columns and 4 GPIO inputs to check which row was chosen by the user. so you need to initialize all columns by low voltage at first and then drive one column at a time with high voltage and keep interesting 
+![image](https://user-images.githubusercontent.com/61450720/208615723-16a5f4de-3a38-4134-98cc-8e17a5e10da3.png)
+#### Part of Read character function
+As as you can see in the first part I driver column 1 to check if the user has pressed any of this columns buttons and do the same to other columns (check code)
+![image](https://user-images.githubusercontent.com/61450720/208616856-b4cf19a0-e906-48c9-b834-6be7751a5ce8.png)
+
+### LCD
+First of all here is how to connect the LCD 16x2, you will need 7 GPIO's pins in the 4 pins mode: Data pin4-pin7, en, RS, RW. you need to connect both grounds and VCC to the ground and 3.3v. Moreover, you need to connect contrast control to 3.3v (and in case you need to control the contrast, you may use potentiometer)
+![LCD16x2 Pins](https://user-images.githubusercontent.com/61450720/208611523-a7c17a5d-b766-4765-8d51-65620a8c0c15.png)
+#### Send to LCD
+This function send 8 bits only
+
+![image](https://user-images.githubusercontent.com/61450720/208612844-7500a2cf-2dab-4f31-ac62-ef00eae71388.png)
+#### LCD send command and data 
+in order to differentiate whether it is data or not, RS should be 1 while sending data and zero while sending command
+![image](https://user-images.githubusercontent.com/61450720/208613590-f4e27012-04a9-4a50-baa1-79aefc7e08ff.png)
+#### clear and put cursor
+in order to clear, you just send a command=0x01 and in order to specify where to put the cursor, you may notice that each combination uses different command
+![image](https://user-images.githubusercontent.com/61450720/208614087-eb68c9b2-50e4-47f6-a487-34a2a3706721.png)
+#### initialize the LCD
+as we are using the 4 bit mode, so we need to initialize this mode first and then initialize the display a you can see, it is just sending some commands in row
+![image](https://user-images.githubusercontent.com/61450720/208614590-b4d1b6f7-e02d-4144-92f3-8f281859b488.png)
+### Relay
+Here is the pinout for the relay, all you need to do to connect VCC and GND with VCC and GND and connect signal pin with GPIO output. 
+
+![5V-single-channel-relay-module-pinout-diagram](https://user-images.githubusercontent.com/61450720/208617265-febd9a09-4b5b-4b65-a258-259b3fbfd5d0.jpg)
+### Active buzzer
+in order to use the active buzzer you need to configure the timer and change the prescaler to change the frequency
+
+![image](https://user-images.githubusercontent.com/61450720/208617853-7ccc2534-ac31-42c8-9915-9004fc123739.png)
+
+## Lightning control module code walk-through
+Here is the pinout for the Lighting resistor module
+
+![LDR-Sensor-Module-Hardware-Overview](https://user-images.githubusercontent.com/61450720/208618689-c7d39951-ecda-41f2-ab48-69cf575adc95.jpg)
+
+Here is the pinout for the PIR sensor
+
+![Motion-sensor-connection](https://user-images.githubusercontent.com/61450720/208618940-14da2cb0-ef84-4265-8f9c-a86b861fe0b1.png)
+
+In order to be able to use the light resistor, we need ADC input. Moreover, PIR need GPIO input. 
+
+![image](https://user-images.githubusercontent.com/61450720/208618154-ccaa296e-820f-4701-aa03-79482b95d720.png)
+![image](https://user-images.githubusercontent.com/61450720/208618014-77fbe33f-a4cc-4a82-9f83-d6f406c72085.png)
+
+# Limitations
+Limitations
+
+Security Module Limitations:
+
+- We were not able to use the RFID sensor to use the user ID card as authentication method.
+- We were not able to connect to the authenitcation module to an online database of users as we faced problems with the WiFi module. Instead of that, we tested the security module on a local database of user IDs and their respective passwords.
+
+Lightening Module Limitations
+
+- The resistor sensor is not of high accuracy and can be substituted with better sensors such as Ambient light sensors. 
+Time Constraints Limitations: 
+- Due to the time constraints posed by the semester, we were not able to integrate the above limitations in our project.
 # Future Work
 Some potential features that could be included in our system might include:
 <ul>
